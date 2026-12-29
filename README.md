@@ -21,7 +21,7 @@ An interactive Power BI dashboard designed to analyze hospital operations, patie
 ## 📂 Project Files
 
 - 📊 **Power BI Dashboard:** [Download PBIX File](Papollo%20Hospital%20Dashboard.pbix)
-- 🖼️ **Dashboard Screenshot:** [View Screenshot](Screenshot%20of%20Papollo%20Hospital%20Dashboard.png)
+- 🖼️ **Dashboard Screenshot:** https://github.com/Mowaseem272153/Papollo-Hospital/blob/main/Screenshot%20of%20Papollo%20Hospital%20Dashboard.PNG
 
 ## 📸 Dashboard Preview
 
